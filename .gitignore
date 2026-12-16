@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+*.log
+*.pkl
+*.npy
+hand_landmarker.task
+trained_model.json
+data/*.csv
+normalization.json
